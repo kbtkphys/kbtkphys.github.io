@@ -53,6 +53,8 @@
     .notes-list { list-style: none; padding: 0; margin: 0; }
     .note { margin: 0 0 .7rem; }
     .note small { color: var(--muted); }
+    .conference-list .note { position: relative; padding-left: 1rem; }
+    .conference-list .note::before { content: "›"; position: absolute; left: 0; top: -.08rem; color: #64748b; font-size: 1.15rem; font-weight: 700; line-height: 1.7; }
 
     .linkbar{margin:.25rem 0 0}
     .linkbar a{margin-right:1rem;font-size:.95rem}
@@ -470,7 +472,7 @@
   <section id="conferences">
   <h2>Conference slides</h2>
   <div class="card">
-  <ul class="notes-list">
+  <ul class="notes-list conference-list">
     <li class="pub-year"> <b>2026</b> </li>
     <li class="note">
       <div class="title">Microscopic Theory of Superconducting Devices: From Vortex Penetration to Nonequilibrium Nonlinear Electrodynamics (39th International Symposium on Superconductivity (ISS2026), Dec.3, 2026)
